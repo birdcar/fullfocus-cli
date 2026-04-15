@@ -1,0 +1,23 @@
+{
+  "name": "fullfocus-cli",
+  "version": "0.1.0",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "typecheck": "bun run --bun tsc --noEmit",
+    "test": "bun test",
+    "build": "bun build --compile src/index.ts --outfile fullfocus"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@doist/todoist-api-typescript": "^7.10.0",
+    "clipanion": "^4.0.0-rc.4"
+  }
+}

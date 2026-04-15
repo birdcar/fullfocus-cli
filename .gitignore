@@ -1,0 +1,19 @@
+node_modules
+*.tgz
+
+coverage
+*.lcov
+
+.env
+.env.*
+!.env.example
+
+*.tsbuildinfo
+
+.DS_Store
+.idea
+.cursor
+
+# compiled binary
+fullfocus
+fullfocus-*
